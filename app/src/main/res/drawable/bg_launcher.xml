@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Soft sky-to-cream vertical gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="#FFF1DF"
+                android:centerColor="#F2F7FF"
+                android:startColor="#DCEEFF"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Subtle decorative soft bubble top-left -->
+    <item
+        android:left="-90dp"
+        android:top="-70dp"
+        android:width="260dp"
+        android:height="260dp">
+        <shape android:shape="oval">
+            <solid android:color="#22FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- Subtle decorative soft bubble top-right -->
+    <item
+        android:right="-60dp"
+        android:top="20dp"
+        android:width="220dp"
+        android:height="220dp">
+        <shape android:shape="oval">
+            <solid android:color="#30CBE7FF" />
+        </shape>
+    </item>
+
+    <!-- Subtle decorative soft bubble bottom-left -->
+    <item
+        android:bottom="-90dp"
+        android:left="30dp"
+        android:width="260dp"
+        android:height="260dp">
+        <shape android:shape="oval">
+            <solid android:color="#33FFE0B2" />
+        </shape>
+    </item>
+
+    <!-- Subtle decorative soft bubble bottom-right -->
+    <item
+        android:bottom="-80dp"
+        android:right="-50dp"
+        android:width="240dp"
+        android:height="240dp">
+        <shape android:shape="oval">
+            <solid android:color="#28FFD4E5" />
+        </shape>
+    </item>
+</layer-list>

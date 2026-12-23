@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kinder-Start</string>
+    <string name="switching_launcher">Wechsle zum Standard-Launcher …</string>
+    <string name="no_fallback_launcher">Kein Standard-Launcher gefunden</string>
+    <string name="app_not_installed">%1$s ist nicht installiert</string>
+    <string name="app_open_error">%1$s konnte nicht geöffnet werden</string>
+</resources>

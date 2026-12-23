@@ -1,0 +1,6 @@
+# Build artifacts and local signing keystore
+build/
+*.apk
+*.apk.idsig
+*.keystore
+*.jks

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Rounded friendly background -->
+    <path
+        android:fillColor="#4DA3FF"
+        android:pathData="M24,6 L84,6 A18,18 0 0 1 102,24 L102,84 A18,18 0 0 1 84,102 L24,102 A18,18 0 0 1 6,84 L6,24 A18,18 0 0 1 24,6 Z" />
+
+    <!-- Soft inner circle glow -->
+    <path
+        android:fillColor="#66B2FF"
+        android:pathData="M54,18 A36,36 0 1 0 54,90 A36,36 0 1 0 54,18 Z" />
+
+    <!-- Cozy little house roof -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28 L25,52 L32,52 L32,78 A4,4 0 0 0 36,82 L72,82 A4,4 0 0 0 76,78 L76,52 L83,52 Z" />
+
+    <!-- Playful yellow star door/window -->
+    <path
+        android:fillColor="#FFD15C"
+        android:pathData="M54,48 L58.4,57.1 L68.4,58.5 L61.2,65.5 L62.9,75.4 L54,70.7 L45.1,75.4 L46.8,65.5 L39.6,58.5 L49.6,57.1 Z" />
+</vector>
